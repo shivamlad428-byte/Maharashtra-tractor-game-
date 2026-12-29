@@ -1,0 +1,6 @@
+{
+  "name": "Tractor Master Pro",
+  "description": "3D Indian tractor driving simulator with village farming, trolley hitching, cargo missions, dynamic day/night and monsoon weather.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
